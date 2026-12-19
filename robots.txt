@@ -1,0 +1,6 @@
+# robots.txt — placeholder domain (replace www.example.com with your live domain)
+# EDIT: Update the Sitemap URL below before publishing.
+User-agent: *
+Allow: /
+
+Sitemap: https://www.example.com/sitemap.xml
