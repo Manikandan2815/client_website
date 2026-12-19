@@ -1,6 +1,6 @@
-# robots.txt — placeholder domain (replace www.example.com with your live domain)
-# EDIT: Update the Sitemap URL below before publishing.
+# robots.txt
+# EDIT: replace with the real domain in the Sitemap line below (currently the GitHub Pages address).
 User-agent: *
 Allow: /
 
-Sitemap: https://www.example.com/sitemap.xml
+Sitemap: https://manikandan2815.github.io/client_website/sitemap.xml

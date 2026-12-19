@@ -14,9 +14,16 @@ Files in the template:
 | `style.css` | Theme: colors, fonts and spacing live in the `:root` block at the top |
 | `script.js` | Mobile menu, smooth scroll, About counters/reveal, FAQ accordion, consultation-form validation + WhatsApp handoff, floating WhatsApp links, back-to-top. **WhatsApp number constant is at the top of this file.** |
 | `404.html` | Standalone "Page Not Found" page (same header/footer style, "Go Home" button). It loads only `style.css` — no JavaScript. |
-| `robots.txt` | Search-engine crawl rules + sitemap URL (placeholder domain) |
-| `sitemap.xml` | XML sitemap with the homepage URL (placeholder domain) |
+| `robots.txt` | Search-engine crawl rules + sitemap URL |
+| `sitemap.xml` | XML sitemap with the homepage URL |
 | `images/` | Portrait placeholder, favicon, Open Graph share image (`og-image.jpg`) and placeholder artwork |
+| `README.md` | Project overview, technologies, how to run locally and GitHub Pages deployment notes |
+| `.nojekyll` | Empty file — tells GitHub Pages to serve the files as-is (no Jekyll processing) |
+| `.gitignore` | Ignores `.DS_Store`, `node_modules/` and `.env` |
+
+All asset paths in the HTML, CSS and JavaScript are **relative** (no leading `/`), so the
+site works both from a domain root and from the GitHub Pages project subfolder
+`https://manikandan2815.github.io/client_website/`.
 
 ---
 
@@ -26,7 +33,7 @@ Files in the template:
 | --- | --- | --- |
 | Page title | `Adv. Aarav Rathore \| Advocate in New Delhi \| Civil, Criminal, Corporate Law` | `index.html` `<title>` (comment: *Page title*). Format: `Adv. [Name] \| Advocate in [City] \| Civil, Criminal, Corporate Law` |
 | Meta description | "Adv. Aarav Rathore is an advocate in New Delhi advising individuals and businesses on civil, criminal, corporate, property, family and documentation matters." (157 characters) | `index.html` `<meta name="description">` (comment: *Meta description*). Keep it roughly 150–160 characters. |
-| Canonical URL | `https://www.example.com/` | `index.html` `<link rel="canonical">` (comment: *Canonical URL*) |
+| Canonical URL | `https://manikandan2815.github.io/client_website/` | `index.html` `<link rel="canonical">` (comment: *EDIT: replace with the real domain*) |
 | Browser theme color | `#0B1F3A` | `index.html` `<meta name="theme-color">` and `404.html` (match `--navy`) |
 | Favicon | `images/favicon.svg` | Replace the file in `images/` or change the `<link rel="icon">` (and `apple-touch-icon`) href in `index.html` |
 | Web fonts | Playfair Display + Inter (Google Fonts, `display=swap`, preconnect) | `index.html` **and** `404.html` `<link>` tags to Google Fonts **and** `--font-display` / `--font-body` in `style.css` |
@@ -39,24 +46,29 @@ Files in the template:
 
 ## 1b. Search engines, social sharing & SEO placeholders
 
-The domain **`https://www.example.com/`** is a placeholder used consistently in every URL
-below. Replace it with your live domain (https, with or without `www` — whichever you use,
-use the same one everywhere) in **all** of these places:
+The site is currently configured for GitHub Pages at the project-subfolder base URL
+**`https://manikandan2815.github.io/client_website/`**. That base URL is used consistently in
+every SEO URL below and each spot is marked **`EDIT: replace with the real domain`**
+(`<!-- EDIT: replace with the real domain -->` in HTML, `#` / `<!-- -->` comments in
+`robots.txt` / `sitemap.xml`). When the client buys a custom domain, replace the base URL
+`https://manikandan2815.github.io/client_website/` with the new domain (https, with or without
+`www` — whichever you use, use the same one everywhere) in **all** of these places:
 
 | Placeholder | Current value | File / location |
 | --- | --- | --- |
-| Canonical URL | `https://www.example.com/` | `index.html` `<link rel="canonical">` |
-| Open Graph URL | `https://www.example.com/` | `index.html` `<meta property="og:url">` |
-| Open Graph image URL | `https://www.example.com/images/og-image.jpg` | `index.html` `<meta property="og:image">` |
-| Twitter card image URL | `https://www.example.com/images/og-image.jpg` | `index.html` `<meta name="twitter:image">` |
-| Sitemap URL in robots file | `https://www.example.com/sitemap.xml` | `robots.txt` → `Sitemap:` line |
-| Sitemap homepage URL + lastmod | `https://www.example.com/` · `2026-12-19` | `sitemap.xml` → `<loc>` and `<lastmod>` (update `<lastmod>` whenever content changes; add more `<url>` blocks if you add pages) |
+| Canonical URL | `https://manikandan2815.github.io/client_website/` | `index.html` `<link rel="canonical">` — `<!-- EDIT: replace with the real domain -->` |
+| Open Graph URL | `https://manikandan2815.github.io/client_website/` | `index.html` `<meta property="og:url">` — `<!-- EDIT: replace with the real domain -->` |
+| Open Graph image URL | `https://manikandan2815.github.io/client_website/images/og-image.jpg` | `index.html` `<meta property="og:image">` — `<!-- EDIT: replace with the real domain -->` |
+| Twitter card image URL | `https://manikandan2815.github.io/client_website/images/og-image.jpg` | `index.html` `<meta name="twitter:image">` — `<!-- EDIT: replace with the real domain -->` |
+| JSON-LD URLs (`@id`, `url`, `image`, `logo`) | `https://manikandan2815.github.io/client_website/#legalservice`, `…/client_website/`, `…/client_website/images/og-image.jpg`, `…/client_website/images/favicon.svg` | `index.html` `<script type="application/ld+json">` — preceded by `<!-- EDIT: replace with the real domain -->` |
+| Sitemap URL in robots file | `https://manikandan2815.github.io/client_website/sitemap.xml` | `robots.txt` → `Sitemap:` line — `# EDIT: replace with the real domain` |
+| Sitemap homepage URL + lastmod | `https://manikandan2815.github.io/client_website/` · `2026-12-19` | `sitemap.xml` → `<loc>` and `<lastmod>` (update `<lastmod>` whenever content changes; add more `<url>` blocks if you add pages) — `<!-- EDIT: replace with the real domain -->` |
 | Social share image | `images/og-image.jpg` (1200 × 630 px JPEG) | Replace the file in `images/`. It shows the placeholder name, monogram, tagline and practice list — regenerate it with your own name/branding (same file name, 1200 × 630, under ~1 MB). |
 | Open Graph / Twitter title, description, image alt | "Adv. Aarav Rathore \| Advocate in New Delhi …" | `index.html` `<meta property="og:title">`, `og:description`, `og:image:alt`, `og:site_name`, and the matching `twitter:title`, `twitter:description`, `twitter:image:alt` tags. Keep them in sync with `<title>` and the meta description. |
 | Structured data (JSON-LD) | `LegalService` + `Attorney` schema for "Adv. Aarav Rathore" | `index.html` `<script type="application/ld+json">` — replace **every** value: `@id`, `name`, `alternateName`, `description`, `url`, `image`, `logo`, `telephone` (`+91-98765-43210`), `email` (`adv.aarav@example.com`), `address` (`Chamber No. 12, Patiala House Courts`, New Delhi, Delhi 110001, IN), `areaServed`, `openingHours` / `openingHoursSpecification` (Mo–Sa 10:00–18:00), `founder` (`Aarav Rathore`, Advocate) and `knowsAbout`. Keep the details identical to the Contact section and footer. After replacing the social links, add a `"sameAs": ["<LinkedIn URL>", "<Facebook URL>", "<Instagram URL>", "<X URL>"]` array inside the object. Validate the edited block at <https://validator.schema.org/>. |
 | Crawl rules | `User-agent: *` / `Allow: /` | `robots.txt` |
 | 404 page | `404.html` — title, message, buttons, brand, copyright and disclaimer | `404.html` (8 `EDIT:` comments). The "Go Home" button links to `index.html`; the secondary button links to `index.html#contact`. Keep brand/copyright/disclaimer in sync with `index.html`. Most hosts serve `404.html` automatically for unknown URLs — check your host's documentation. |
-| Google Search Console / sitemap submission | — | After publishing, submit `https://<your-domain>/sitemap.xml` in Google Search Console and test the homepage with the Rich Results Test. |
+| Google Search Console / sitemap submission | — | After publishing, submit `https://manikandan2815.github.io/client_website/sitemap.xml` (or `https://<real-domain>/sitemap.xml`) in Google Search Console and test the homepage with the Rich Results Test. |
 
 Accessibility helpers already wired in `index.html`: `lang="en"`, a skip link to
 `<main id="main">`, one `<h1>` with ordered `<h2>`/`<h3>` headings, `aria-label`s on the
@@ -461,11 +473,14 @@ Breakpoints are mobile-first (`min-width`) in `style.css`:
 ## 15. Final checks after replacing content
 
 1. Search `index.html` and `404.html` for `EDIT:` and confirm every marker has been reviewed.
-2. Search `index.html` for `example.com` and replace **every** URL/email placeholder with
-   your live domain and email: canonical, `og:url`, `og:image`, `twitter:image`, JSON-LD
-   (`@id`, `url`, `image`, `logo`), `adv.aarav@example.com` (footer/contact/top bar) and
-   the social link placeholders. Then update `robots.txt` (sitemap URL) and `sitemap.xml`
-   (`<loc>` + `<lastmod>`).
+2. Search the project for `manikandan2815.github.io` and `replace with the real domain`
+   and replace **every** URL with your live domain: canonical, `og:url`, `og:image`,
+   `twitter:image`, JSON-LD (`@id`, `url`, `image`, `logo`) in `index.html`, the
+   `Sitemap:` line in `robots.txt` and the `<loc>` in `sitemap.xml`. Also search for
+   `example.com` and replace the placeholder email `adv.aarav@example.com`
+   (footer/contact/top bar/JSON-LD), the form placeholder `you@example.com` (optional)
+   and the three social link placeholders (LinkedIn, Facebook, Instagram, X). Then
+   update `<lastmod>` in `sitemap.xml`.
 3. Replace `images/og-image.jpg` with a 1200 × 630 branded share image and replace
    `images/favicon.svg` / `images/advocate-portrait.png`. Confirm the About/hero fallback
    placeholder is no longer shown.
