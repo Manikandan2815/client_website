@@ -1,5 +1,5 @@
 /* =========================================================
-   Adv. Aarav Rathore — Portfolio
+   Adv. Jayakumar — Portfolio
    Interactions: sticky navbar, mobile menu, smooth scrolling,
    reveal/counters, FAQ accordion, consultation form (WhatsApp),
    floating WhatsApp links, back-to-top

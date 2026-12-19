@@ -1,5 +1,5 @@
 /* =========================================================
-   Adv. Aarav Rathore - Portfolio
+   Adv. Jayakumar - Portfolio
    Mobile-first stylesheet.
 
    BREAKPOINTS
@@ -3198,11 +3198,11 @@ body.nav-open .primary-nav {
   }
 
   .hero__meta li {
-    padding-right: clamp(0.75rem, 2vw, 2.25rem);
+    padding-right: clamp(0.75rem, 2vw, 2rem);
   }
 
   .hero__meta li + li {
-    padding-left: clamp(0.75rem, 2vw, 2.25rem);
+    padding-left: clamp(0.75rem, 2vw, 2rem);
     border-left: 1px solid rgba(var(--off-white-rgb), 0.12);
   }
 

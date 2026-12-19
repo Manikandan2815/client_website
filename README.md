@@ -1,14 +1,17 @@
-# Advocate Portfolio Website — Adv. Aarav Rathore (Placeholder)
+# Advocate Portfolio Website — Adv. Jayakumar
 
-A single-page portfolio website for an advocate / law chambers, with a separate 404
-page. It presents the advocate's profile, practice areas, experience and education,
-articles, frequently asked questions, and a consultation request form that hands off
-to WhatsApp. The layout is fully responsive and works without a build step.
+A single-page portfolio website for **Adv. Jayakumar**, an advocate at the **Madras
+High Court, Chennai, Tamil Nadu**, with a separate 404 page. It presents the
+advocate's profile, practice areas, experience and education, articles, frequently
+asked questions, and a consultation request form that hands off to WhatsApp. The
+layout is fully responsive and works without a build step.
 
-> **Note:** All names, phone numbers, email addresses, chamber addresses, social
-> links, statistics and article/FAQ text are **placeholder content** for template
-> purposes only. Replace them before publishing to a real client. See
-> `REPLACE-CHECKLIST.md` for every placeholder and where to change it.
+> **Note:** The advocate's name, court and city are set to the real details (Adv.
+> Jayakumar, Madras High Court, Chennai). The remaining details — portrait photo,
+> phone number, email address, chamber address, enrolment number, social links,
+> statistics and article/FAQ text — are **placeholder content** for template purposes
+> only. Replace them before publishing to a real client. See `REPLACE-CHECKLIST.md`
+> for every placeholder and where to change it.
 
 ## Technologies used
 

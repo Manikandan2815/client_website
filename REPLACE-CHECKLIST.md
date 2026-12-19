@@ -1,4 +1,4 @@
-# Replace Checklist — Adv. Aarav Rathore Portfolio Template
+# Replace Checklist — Adv. Jayakumar Portfolio Template
 
 This site is a **placeholder template**. Everything a new advocate needs to replace is
 listed below. In `index.html` and `404.html`, every placeholder item is preceded by an
@@ -31,15 +31,17 @@ site works both from a domain root and from the GitHub Pages project subfolder
 
 | Placeholder | Current value | Where to change |
 | --- | --- | --- |
-| Page title | `Adv. Aarav Rathore \| Advocate in New Delhi \| Civil, Criminal, Corporate Law` | `index.html` `<title>` (comment: *Page title*). Format: `Adv. [Name] \| Advocate in [City] \| Civil, Criminal, Corporate Law` |
-| Meta description | "Adv. Aarav Rathore is an advocate in New Delhi advising individuals and businesses on civil, criminal, corporate, property, family and documentation matters." (157 characters) | `index.html` `<meta name="description">` (comment: *Meta description*). Keep it roughly 150–160 characters. |
+| Page title | `Adv. Jayakumar \| Advocate in Chennai \| Civil, Criminal, Corporate Law` | `index.html` `<title>` (comment: *Page title*). Format: `Adv. [Name] \| Advocate in [City] \| Civil, Criminal, Corporate Law` |
+| Meta description | "Adv. Jayakumar is an advocate in Chennai at the Madras High Court, advising clients on civil, criminal, corporate, property, family and documentation matters." (158 characters) | `index.html` `<meta name="description">` (comment: *Meta description*). Keep it roughly 150–160 characters. |
 | Canonical URL | `https://manikandan2815.github.io/client_website/` | `index.html` `<link rel="canonical">` (comment: *EDIT: replace with the real domain*) |
 | Browser theme color | `#0B1F3A` | `index.html` `<meta name="theme-color">` and `404.html` (match `--navy`) |
-| Favicon | `images/favicon.svg` | Replace the file in `images/` or change the `<link rel="icon">` (and `apple-touch-icon`) href in `index.html` |
+| Favicon | `images/favicon.svg` (JK monogram) | Replace the file in `images/` when final brand artwork is ready, or change the `<link rel="icon">` (and `apple-touch-icon`) href in `index.html` |
 | Web fonts | Playfair Display + Inter (Google Fonts, `display=swap`, preconnect) | `index.html` **and** `404.html` `<link>` tags to Google Fonts **and** `--font-display` / `--font-body` in `style.css` |
-| Advocate name | Aarav Rathore | `index.html`: `<title>`, meta description, Open Graph/Twitter titles, JSON-LD, header brand, hero `<h1>`, footer brand, copyright, image `alt` texts, aria-labels (plus `404.html` title, brand and copyright) |
-| Initials / monogram | `AR` | `index.html`: header `.brand-mark` and footer `.brand-mark` (and `404.html` header). Also the `AR` monogram drawn into `images/og-image.jpg`. |
-| Role / title | Advocate & Legal Counsel | `index.html`: header `.brand-role`, footer `.brand-role` |
+| Advocate name | ✅ **Done — Adv. Jayakumar** | Applied in `index.html` (`<title>`, meta description, Open Graph/Twitter tags, JSON-LD, header brand, hero `<h1>`, About heading and bio, footer brand, copyright, image `alt` texts, aria-labels) and `404.html` (title, description, brand and copyright) |
+| Court & city | ✅ **Done — Madras High Court, Chennai, Tamil Nadu** | Applied in `index.html` (hero eyebrow, intro, credentials, captions, About, timeline, education, Courts of Practice, FAQ, contact address, map, footer, JSON-LD) and `404.html` |
+| Initials / monogram | ✅ **Done — `JK`** | Applied in `index.html` (header and footer `.brand-mark`), `404.html` header, `images/favicon.svg`, `images/portrait-placeholder.svg` and `images/og-image.jpg` |
+| Role / title | ✅ **Done — `Advocate · Madras High Court`** (displayed uppercase) | Applied in `index.html` header and footer `.brand-role`, and `404.html` header |
+| Court of practice (Courts of Practice strip) | ✅ **Done — Madras High Court, District Courts, Tribunals** | `index.html` `<!-- EDIT: Courts badge 1..3 label -->` |
 | Tagline | "Clear counsel. Confident representation." | `index.html`: hero `.hero__tagline` and footer `.footer__tagline` (also the tagline on `images/og-image.jpg`) |
 
 ---
@@ -63,9 +65,9 @@ every SEO URL below and each spot is marked **`EDIT: replace with the real domai
 | JSON-LD URLs (`@id`, `url`, `image`, `logo`) | `https://manikandan2815.github.io/client_website/#legalservice`, `…/client_website/`, `…/client_website/images/og-image.jpg`, `…/client_website/images/favicon.svg` | `index.html` `<script type="application/ld+json">` — preceded by `<!-- EDIT: replace with the real domain -->` |
 | Sitemap URL in robots file | `https://manikandan2815.github.io/client_website/sitemap.xml` | `robots.txt` → `Sitemap:` line — `# EDIT: replace with the real domain` |
 | Sitemap homepage URL + lastmod | `https://manikandan2815.github.io/client_website/` · `2026-12-19` | `sitemap.xml` → `<loc>` and `<lastmod>` (update `<lastmod>` whenever content changes; add more `<url>` blocks if you add pages) — `<!-- EDIT: replace with the real domain -->` |
-| Social share image | `images/og-image.jpg` (1200 × 630 px JPEG) | Replace the file in `images/`. It shows the placeholder name, monogram, tagline and practice list — regenerate it with your own name/branding (same file name, 1200 × 630, under ~1 MB). |
-| Open Graph / Twitter title, description, image alt | "Adv. Aarav Rathore \| Advocate in New Delhi …" | `index.html` `<meta property="og:title">`, `og:description`, `og:image:alt`, `og:site_name`, and the matching `twitter:title`, `twitter:description`, `twitter:image:alt` tags. Keep them in sync with `<title>` and the meta description. |
-| Structured data (JSON-LD) | `LegalService` + `Attorney` schema for "Adv. Aarav Rathore" | `index.html` `<script type="application/ld+json">` — replace **every** value: `@id`, `name`, `alternateName`, `description`, `url`, `image`, `logo`, `telephone` (`+91-98765-43210`), `email` (`adv.aarav@example.com`), `address` (`Chamber No. 12, Patiala House Courts`, New Delhi, Delhi 110001, IN), `areaServed`, `openingHours` / `openingHoursSpecification` (Mo–Sa 10:00–18:00), `founder` (`Aarav Rathore`, Advocate) and `knowsAbout`. Keep the details identical to the Contact section and footer. After replacing the social links, add a `"sameAs": ["<LinkedIn URL>", "<Facebook URL>", "<Instagram URL>", "<X URL>"]` array inside the object. Validate the edited block at <https://validator.schema.org/>. |
+| Social share image | `images/og-image.jpg` (1200 × 630 px JPEG) | Already updated for **Adv. Jayakumar** (JK monogram, "Madras High Court, Chennai", "Chennai, Tamil Nadu"). Replace the file in `images/` with your own photo/branding if preferred (same file name, 1200 × 630, under ~1 MB). |
+| Open Graph / Twitter title, description, image alt | "Adv. Jayakumar \| Advocate in Chennai …" | `index.html` `<meta property="og:title">`, `og:description`, `og:image:alt`, `og:site_name`, and the matching `twitter:title`, `twitter:description`, `twitter:image:alt` tags. Keep them in sync with `<title>` and the meta description. ✅ Name, court and city already updated. |
+| Structured data (JSON-LD) | `LegalService` + `Attorney` schema for "Adv. Jayakumar" | `index.html` `<script type="application/ld+json">` — name, court, city, region (`Chennai`, `Tamil Nadu`) and founder are **done**. Remaining placeholders to replace: `telephone` (`+91-98765-43210`), `email` (`adv.jayakumar@example.com`), `streetAddress` + `postalCode` (`Chamber No. 12, Madras High Court Campus`, `600104`), `openingHours` / `openingHoursSpecification` (Mo–Sa 10:00–18:00) and `knowsAbout` (review). Keep the details identical to the Contact section and footer. After replacing the social links, add a `"sameAs": ["<LinkedIn URL>", "<Facebook URL>", "<Instagram URL>", "<X URL>"]` array inside the object. Validate the edited block at <https://validator.schema.org/>. |
 | Crawl rules | `User-agent: *` / `Allow: /` | `robots.txt` |
 | 404 page | `404.html` — title, message, buttons, brand, copyright and disclaimer | `404.html` (8 `EDIT:` comments). The "Go Home" button links to `index.html`; the secondary button links to `index.html#contact`. Keep brand/copyright/disclaimer in sync with `index.html`. Most hosts serve `404.html` automatically for unknown URLs — check your host's documentation. |
 | Google Search Console / sitemap submission | — | After publishing, submit `https://manikandan2815.github.io/client_website/sitemap.xml` (or `https://<real-domain>/sitemap.xml`) in Google Search Console and test the homepage with the Rich Results Test. |
@@ -85,11 +87,11 @@ The same phone/email/location appears in several places — update **all** of th
 | Placeholder | Current value | Where to change |
 | --- | --- | --- |
 | Phone number | `+91 98765 43210` / `tel:+919876543210` | `index.html`: top bar (`.topbar`), Contact section (`.contact-card__link`), footer (`.footer__contact-list`) — update both the `tel:` link and the visible text |
-| Email address | `adv.aarav@example.com` / `mailto:adv.aarav@example.com` | `index.html`: top bar, Contact section, footer — update both the `mailto:` link and the visible text (the consultation form sends to WhatsApp, not email) |
+| Email address | `adv.jayakumar@example.com` / `mailto:adv.jayakumar@example.com` (placeholder) | `index.html`: top bar, Contact section, footer — update both the `mailto:` link and the visible text (the consultation form sends to WhatsApp, not email) |
 | WhatsApp number | `919876543210` (placeholder, digits only with country code) | `script.js` → `var WHATSAPP_NUMBER = "919876543210";` at the very top (single constant used by the form, the "Chat on WhatsApp" button and the floating WhatsApp button). Also update the fallback `href="https://wa.me/919876543210?text=..."` on those two buttons in `index.html` (search for `wa.me`) |
-| Chambers address | "Chamber No. 12, Patiala House Courts, New Delhi – 110001 (Placeholder)" | `index.html`: Contact section (`<!-- EDIT: Office address -->`) and footer (`<!-- EDIT: Footer office address -->`) |
+| Chambers address | "Chamber No. 12, Madras High Court Campus, Chennai, Tamil Nadu – 600104 (Placeholder)" | `index.html`: Contact section (`<!-- EDIT: Office address -->`) and footer (`<!-- EDIT: Footer office address -->`) |
 | Office hours | "Mon – Sat, 10:00 AM – 6:00 PM" | `index.html`: Contact section (`<!-- EDIT: Office hours -->`) and footer (`<!-- EDIT: Footer office hours -->`) |
-| Map location | "Patiala House Courts, New Delhi" | `index.html`: Contact section `<!-- EDIT: Google Maps embed placeholder -->` — replace the `<iframe src>` with your own Google Maps embed link |
+| Map location | "Madras High Court, Chennai, Tamil Nadu" | `index.html`: Contact section `<!-- EDIT: Google Maps embed placeholder -->` — replace the `<iframe src>` with your own Google Maps embed link |
 | Social links | Placeholder platform URLs (LinkedIn, Facebook, Instagram, X home pages) | `index.html`: footer `.footer__social` list — `<!-- EDIT: Social media links -->` and the per-icon `<!-- EDIT: ... profile link (placeholder) -->` comments; update the `href` and `aria-label` for each |
 
 ---
@@ -106,7 +108,7 @@ or change the `src` in `index.html` / `style.css`.
 | Portrait fallback | `images/portrait-placeholder.svg` | Shown automatically via `onerror` if the PNG is missing (both portraits). Its own colors are hard-coded inside the SVG. |
 | Hero background photo | `images/hero-bg.jpg` | Optional. Loaded in `script.js` (`heroBg.src`) and set in `style.css` (`.hero.has-hero-bg`). If missing, the navy gradient fallback is shown. |
 | Favicon | `images/favicon.svg` | `index.html` and `404.html` `<head>` |
-| Open Graph / social share image | `images/og-image.jpg` (1200 × 630 JPEG) | Referenced by `og:image`, `og:image:width/height`, `twitter:image` and JSON-LD `image` in `index.html`. Placeholder artwork with the advocate name and monogram — replace it with your own branded card. |
+| Open Graph / social share image | `images/og-image.jpg` (1200 × 630 JPEG) | Referenced by `og:image`, `og:image:width/height`, `twitter:image` and JSON-LD `image` in `index.html`. Branded artwork with Adv. Jayakumar, the JK monogram and Chennai — replace it with your own branded card if preferred. |
 
 Image recommendations: portrait **4:5** ratio (e.g. 640×800), social share image **1200 × 630** (1.91:1), hero background landscape.
 All content images use `max-width: 100%; height: auto;`, have explicit `width`/`height`
@@ -121,15 +123,15 @@ inline SVG/CSS, so they need no image attributes. If you swap an insight tile fo
 
 | Placeholder | Where to change (`index.html`) |
 | --- | --- |
-| Eyebrow: "Advocate · High Court of Delhi" | `<!-- EDIT: Hero eyebrow text -->` |
-| Heading: "Adv. Aarav Rathore" | `<!-- EDIT: Advocate name (hero heading) -->` (first name plain, surname in `<em>Rathore</em>` for the gold italic) |
+| Eyebrow: "Advocate · Madras High Court, Chennai" (done) | `<!-- EDIT: Hero eyebrow text -->` |
+| Heading: "Adv. Jayakumar" (done) | `<!-- EDIT: Advocate name (hero heading) -->` (first line `Adv.` plain white, name in `<em>Jayakumar</em>` for the gold italic second line) |
 | Tagline | `<!-- EDIT: Hero tagline -->` |
 | Introduction paragraph | `<!-- EDIT: Hero introduction -->` |
 | Primary button "Book a Consultation" (`#contact`) | `<!-- EDIT: Hero CTA buttons -->` |
 | Secondary button "Practice Areas" (`#practice-areas`) | same block |
-| Credentials: `10+` Years at the Bar · `500+` Matters Advised · `Delhi` Chambers | `<!-- EDIT: Hero credentials / counters -->` (`ul.hero__meta`) |
+| Credentials: `10+` Years at the Bar · `500+` Matters Advised · `Chennai` Chambers | `<!-- EDIT: Hero credentials / counters -->` (`ul.hero__meta`) |
 | Portrait & alt text | `<!-- EDIT: Hero portrait image -->` |
-| Caption "Chambers · New Delhi" | `<!-- EDIT: Portrait caption -->` |
+| Caption "Chambers · Chennai" | `<!-- EDIT: Portrait caption -->` |
 
 ---
 
@@ -181,10 +183,10 @@ Icons are inline SVGs inside `.trust-item__icon`.
 
 | Placeholder | Where to change (`index.html`) |
 | --- | --- |
-| Portrait image + alt | `<!-- EDIT: About portrait image -->` |
-| Portrait badge "10+ Years of Practice" | `<!-- EDIT: Experience badge -->` (number in `<strong>`, label in text) |
+| Portrait image + alt | `<!-- EDIT: About portrait image -->` (alt: "Adv. Jayakumar, Advocate, Madras High Court, Chennai") |
+| Portrait badge "10+ Years in Chennai" | `<!-- EDIT: Experience badge -->` (number in `<strong>`, label in text) |
 | Eyebrow "About the Advocate" | `<!-- EDIT: About eyebrow text -->` |
-| Heading "A Practice Built on Trust and Clarity" | `<!-- EDIT: About heading -->` |
+| Heading "Adv. Jayakumar: Trusted Counsel in Chennai" | `<!-- EDIT: About heading -->` |
 | Bio paragraph 1 | `<!-- EDIT: About paragraph 1 -->` |
 | Bio paragraph 2 | `<!-- EDIT: About paragraph 2 -->` |
 | Four highlights (Civil and Corporate Matters; Criminal Defence; Property and Family Law; Contract Drafting and Advisory) | `<!-- EDIT: About highlights -->` (`ul.about__list`, check icon is inline SVG) |
@@ -220,10 +222,10 @@ the bottom. Every field is marked with an `EDIT:` comment.
 | Timeline (4 entries): year range, role/title, court or chamber, one-line description | Each `<li class="timeline__item reveal">` inside `ol.timeline`; every field has its own `<!-- EDIT: Timeline item N ... -->` comment (`2021 — Present` etc.) |
 | Right eyebrow "Academics & Enrolment" | `<!-- EDIT: Education eyebrow text -->` |
 | Right heading "Education and Enrolment" | `<!-- EDIT: Education heading -->` (`<em>Enrolment</em>` is gold italic) |
-| Card 1: LL.B. degree title, year, college/university | `<!-- EDIT: Education card 1 ... -->` inside `ul.edu-cards` (currently "LL.B. — Bachelor of Laws", `2013`, "Campus Law Centre, University of Delhi") |
-| Card 2: Enrolment with State Bar Council — title, year, bar council + enrolment number | `<!-- EDIT: Education card 2 ... -->` (enrolment number is a placeholder: `D/1234/2014`) |
-| Card 3: Certification & membership — title, year, association, certification note | `<!-- EDIT: Education card 3 ... -->` (membership and certificate text are placeholders) |
-| Courts of Practice strip: label + 3 badge labels (High Court, District Courts, Tribunals) | `<!-- EDIT: Courts of Practice strip -->` and `<!-- EDIT: Courts badge 1..3 label -->`; badge icons are inline SVGs in `.court-badge__icon` |
+| Card 1: LL.B. degree title, year, college/university | `<!-- EDIT: Education card 1 ... -->` inside `ul.edu-cards` (currently "LL.B. — Bachelor of Laws", `2013`, "Dr. Ambedkar Government Law College, Chennai" — placeholder) |
+| Card 2: Enrolment with State Bar Council — title, year, bar council + enrolment number | `<!-- EDIT: Education card 2 ... -->` (Bar Council of Tamil Nadu and Puducherry; the enrolment number is still a placeholder: `MS/1234/2014`) |
+| Card 3: Certification & membership — title, year, association, certification note | `<!-- EDIT: Education card 3 ... -->` (currently "Madras High Court Advocates Association"; membership and certificate text are placeholders) |
+| Courts of Practice strip: label + 3 badge labels (Madras High Court, District Courts, Tribunals) | `<!-- EDIT: Courts of Practice strip -->` and `<!-- EDIT: Courts badge 1..3 label -->`; badge icons are inline SVGs in `.court-badge__icon` |
 
 - Timeline dots/icons are CSS/HTML only: gold line comes from `.timeline::before`, dots from
   `.timeline__item::before`; colours follow `--gold` / `--gold-light` / `--off-white-rgb`.
@@ -356,7 +358,7 @@ right/bottom padding so they never cover its text.
 | Quick links | `<!-- EDIT: Footer quick links -->` — keep in sync with header navigation and section ids |
 | Practice areas links (6) | `<!-- EDIT: Footer practice area links -->` — keep in sync with the six areas in `#practice-areas`; each links to `#practice-areas` |
 | Contact details (address, phone, email, office hours) | `<!-- EDIT: Footer contact details -->` plus the per-item comments (`<!-- EDIT: Footer office address -->`, `<!-- EDIT: Footer phone number ... -->`, `<!-- EDIT: Footer email address ... -->`, `<!-- EDIT: Footer office hours -->`) — mirror the Contact section / top bar |
-| Copyright line + year | `<!-- EDIT: Copyright line -->` — currently `© 2026 Adv. Aarav Rathore. All rights reserved.` |
+| Copyright line + year | `<!-- EDIT: Copyright line -->` — currently `© 2026 Adv. Jayakumar. All rights reserved.` (done) |
 | Disclaimer | `<!-- EDIT: Footer disclaimer -->` — required text: "This website is for information purposes only and does not constitute solicitation or advertisement. The content should not be treated as legal advice." |
 | Floating WhatsApp button | `<!-- EDIT: Floating WhatsApp button -->` — sits after the footer, fixed bottom-right on all screens. Link is built from `WHATSAPP_NUMBER` in `script.js`; `href` is a fallback; `data-whatsapp` holds the pre-filled greeting; `aria-label` is "Chat with chambers on WhatsApp" |
 
@@ -477,13 +479,17 @@ Breakpoints are mobile-first (`min-width`) in `style.css`:
    and replace **every** URL with your live domain: canonical, `og:url`, `og:image`,
    `twitter:image`, JSON-LD (`@id`, `url`, `image`, `logo`) in `index.html`, the
    `Sitemap:` line in `robots.txt` and the `<loc>` in `sitemap.xml`. Also search for
-   `example.com` and replace the placeholder email `adv.aarav@example.com`
+   `example.com` and replace the placeholder email `adv.jayakumar@example.com`
    (footer/contact/top bar/JSON-LD), the form placeholder `you@example.com` (optional)
-   and the three social link placeholders (LinkedIn, Facebook, Instagram, X). Then
+   and the four social link placeholders (LinkedIn, Facebook, Instagram, X). Then
    update `<lastmod>` in `sitemap.xml`.
-3. Replace `images/og-image.jpg` with a 1200 × 630 branded share image and replace
-   `images/favicon.svg` / `images/advocate-portrait.png`. Confirm the About/hero fallback
-   placeholder is no longer shown.
+   Note: the identity rebrand is **done** — Adv. Jayakumar, Madras High Court, Chennai.
+   No old name, city or monogram placeholders remain anywhere in the project (the
+   remaining `example.com` hits are the placeholder email and the form hint only).
+3. `images/og-image.jpg` and `images/favicon.svg` are already branded for Adv.
+   Jayakumar (JK monogram, Chennai). Replace `images/og-image.jpg` with your own
+   1200 × 630 share image if preferred, and replace `images/advocate-portrait.png` with
+   the real portrait. Confirm the About/hero fallback placeholder is no longer shown.
 4. Check the phone/email/address/office hours in all places (top bar, Contact section,
    footer, JSON-LD). Set the WhatsApp number in two places: `WHATSAPP_NUMBER` at the top of
    `script.js` **and** the fallback `wa.me` hrefs on the "Chat on WhatsApp" and floating
